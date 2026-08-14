@@ -1,4 +1,4 @@
-# opencode-slave
+# opencode-worker
 
 Sandboxed public workspace for an autonomous OpenCode worker agent.
 
